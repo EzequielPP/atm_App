@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ezequ\\OneDrive\\Desktop\\Coding\\Proyectos csharp\\cajeroAutomatico\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6841EDDB-1699-437C-A5EB-031050B5E74D}|cajeroAutomatico.csproj|c:\\users\\ezequ\\onedrive\\desktop\\coding\\proyectos csharp\\cajeroautomatico\\cuenta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6841EDDB-1699-437C-A5EB-031050B5E74D}|cajeroAutomatico.csproj|solutionrelative:cuenta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6841EDDB-1699-437C-A5EB-031050B5E74D}|cajeroAutomatico.csproj|c:\\users\\ezequ\\onedrive\\desktop\\coding\\proyectos csharp\\cajeroautomatico\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6841EDDB-1699-437C-A5EB-031050B5E74D}|cajeroAutomatico.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Cuenta.cs",
+              "DocumentMoniker": "C:\\Users\\ezequ\\OneDrive\\Desktop\\Coding\\Proyectos csharp\\cajeroAutomatico\\Cuenta.cs",
+              "RelativeDocumentMoniker": "Cuenta.cs",
+              "ToolTip": "C:\\Users\\ezequ\\OneDrive\\Desktop\\Coding\\Proyectos csharp\\cajeroAutomatico\\Cuenta.cs",
+              "RelativeToolTip": "Cuenta.cs",
+              "ViewState": "AgIAAJgAAAAAAAAAAAAiwDgAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T17:11:17.793Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ezequ\\OneDrive\\Desktop\\Coding\\Proyectos csharp\\cajeroAutomatico\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\ezequ\\OneDrive\\Desktop\\Coding\\Proyectos csharp\\cajeroAutomatico\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAcwBsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T21:10:20.436Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

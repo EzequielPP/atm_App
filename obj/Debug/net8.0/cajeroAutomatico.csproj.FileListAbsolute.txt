@@ -1,0 +1,14 @@
+C:\Users\ezequ\OneDrive\Desktop\Coding\Proyectos csharp\cajeroAutomatico\bin\Debug\net8.0\cajeroAutomatico.exe
+C:\Users\ezequ\OneDrive\Desktop\Coding\Proyectos csharp\cajeroAutomatico\bin\Debug\net8.0\cajeroAutomatico.deps.json
+C:\Users\ezequ\OneDrive\Desktop\Coding\Proyectos csharp\cajeroAutomatico\bin\Debug\net8.0\cajeroAutomatico.runtimeconfig.json
+C:\Users\ezequ\OneDrive\Desktop\Coding\Proyectos csharp\cajeroAutomatico\bin\Debug\net8.0\cajeroAutomatico.dll
+C:\Users\ezequ\OneDrive\Desktop\Coding\Proyectos csharp\cajeroAutomatico\bin\Debug\net8.0\cajeroAutomatico.pdb
+C:\Users\ezequ\OneDrive\Desktop\Coding\Proyectos csharp\cajeroAutomatico\obj\Debug\net8.0\cajeroAutomatico.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ezequ\OneDrive\Desktop\Coding\Proyectos csharp\cajeroAutomatico\obj\Debug\net8.0\cajeroAutomatico.AssemblyInfoInputs.cache
+C:\Users\ezequ\OneDrive\Desktop\Coding\Proyectos csharp\cajeroAutomatico\obj\Debug\net8.0\cajeroAutomatico.AssemblyInfo.cs
+C:\Users\ezequ\OneDrive\Desktop\Coding\Proyectos csharp\cajeroAutomatico\obj\Debug\net8.0\cajeroAutomatico.csproj.CoreCompileInputs.cache
+C:\Users\ezequ\OneDrive\Desktop\Coding\Proyectos csharp\cajeroAutomatico\obj\Debug\net8.0\cajeroAutomatico.dll
+C:\Users\ezequ\OneDrive\Desktop\Coding\Proyectos csharp\cajeroAutomatico\obj\Debug\net8.0\refint\cajeroAutomatico.dll
+C:\Users\ezequ\OneDrive\Desktop\Coding\Proyectos csharp\cajeroAutomatico\obj\Debug\net8.0\cajeroAutomatico.pdb
+C:\Users\ezequ\OneDrive\Desktop\Coding\Proyectos csharp\cajeroAutomatico\obj\Debug\net8.0\cajeroAutomatico.genruntimeconfig.cache
+C:\Users\ezequ\OneDrive\Desktop\Coding\Proyectos csharp\cajeroAutomatico\obj\Debug\net8.0\ref\cajeroAutomatico.dll
